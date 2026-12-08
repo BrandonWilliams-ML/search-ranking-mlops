@@ -1,0 +1,51 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "search-ranking-system"
+version = "1.0.0"
+description = "Hybrid search and learning-to-rank service"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.110,<1.0",
+  "uvicorn[standard]>=0.27,<1.0",
+  "pydantic>=2.6,<3.0",
+  "PyYAML>=6.0",
+  "numpy>=1.26,<3.0",
+  "rank-bm25>=0.2.2",
+  "lightgbm>=4.3,<5.0",
+  "joblib>=1.3"
+]
+
+[project.optional-dependencies]
+serving = [
+  "sentence-transformers>=2.6,<4.0",
+  "faiss-cpu>=1.8.0"
+]
+training = [
+  "pandas>=2.1,<3.0",
+  "scikit-learn>=1.4,<2.0",
+  "sentence-transformers>=2.6,<4.0",
+  "faiss-cpu>=1.8.0",
+  "mlflow>=2.12,<4.0"
+]
+dev = [
+  "pytest>=8.0",
+  "httpx>=0.27",
+  "ruff>=0.4"
+]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+

@@ -1,0 +1,50 @@
+[
+  {
+    "doc_id": "D1",
+    "text": "Machine learning is a field of artificial intelligence that builds systems which learn patterns from data."
+  },
+  {
+    "doc_id": "D2",
+    "text": "Deep learning uses neural networks with multiple layers to learn complex representations."
+  },
+  {
+    "doc_id": "D3",
+    "text": "A transformer is a neural network architecture based on attention mechanisms and is widely used in language models."
+  },
+  {
+    "doc_id": "D4",
+    "text": "Gradient boosting combines decision trees sequentially to improve predictive performance."
+  },
+  {
+    "doc_id": "D5",
+    "text": "Information retrieval finds relevant documents for a user query using ranking and search algorithms."
+  },
+  {
+    "doc_id": "D6",
+    "text": "BM25 is a lexical information retrieval function that scores documents based on query term frequency and document length."
+  },
+  {
+    "doc_id": "D7",
+    "text": "Vector search retrieves semantically similar text using dense numerical embeddings and nearest neighbor indexes."
+  },
+  {
+    "doc_id": "D8",
+    "text": "MLOps applies automation and engineering practices to deploy, monitor, and maintain machine learning systems."
+  },
+  {
+    "doc_id": "D9",
+    "text": "Model monitoring tracks production model quality, data drift, service latency, and operational failures."
+  },
+  {
+    "doc_id": "D10",
+    "text": "Docker packages applications and dependencies into portable containers for consistent deployment."
+  },
+  {
+    "doc_id": "D11",
+    "text": "FastAPI is a Python framework for building APIs with request validation and interactive documentation."
+  },
+  {
+    "doc_id": "D12",
+    "text": "LightGBM is a gradient boosting framework that supports learning to rank objectives such as LambdaRank."
+  }
+]

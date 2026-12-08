@@ -1,0 +1,35 @@
+
+app:
+  name: search-ranking-api
+  version: 1.0.0
+
+data:
+  corpus_path: data/corpus.json
+  qrels_path: data/qrels.json
+
+retrieval:
+  sparse_top_k: 20
+  dense_top_k: 20
+  candidate_top_k: 30
+  dense_enabled: true
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+
+ranking:
+  model_path: artifacts/ranker.txt
+  feature_names:
+    - bm25_score
+    - dense_score
+    - query_token_count
+    - document_token_count
+    - token_overlap
+    - document_char_count
+
+reranking:
+  enabled: false
+  model_name: cross-encoder/ms-marco-MiniLM-L-6-v2
+  top_k: 10
+
+mlflow:
+  experiment_name: hybrid-search-ranking
+  tracking_uri: sqlite:///mlflow.db
+

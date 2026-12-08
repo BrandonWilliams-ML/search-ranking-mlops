@@ -1,0 +1,51 @@
+{
+  "Q1": {
+    "query": "what is machine learning",
+    "relevance": {
+      "D1": 3,
+      "D2": 1
+    }
+  },
+  "Q2": {
+    "query": "neural networks and transformers",
+    "relevance": {
+      "D2": 3,
+      "D3": 3
+    }
+  },
+  "Q3": {
+    "query": "lexical search ranking BM25",
+    "relevance": {
+      "D5": 2,
+      "D6": 3
+    }
+  },
+  "Q4": {
+    "query": "semantic vector retrieval embeddings",
+    "relevance": {
+      "D7": 3,
+      "D3": 1
+    }
+  },
+  "Q5": {
+    "query": "deploy and monitor machine learning models",
+    "relevance": {
+      "D8": 3,
+      "D9": 3
+    }
+  },
+  "Q6": {
+    "query": "containerize a Python API",
+    "relevance": {
+      "D10": 3,
+      "D11": 2
+    }
+  },
+  "Q7": {
+    "query": "learning to rank with gradient boosting",
+    "relevance": {
+      "D4": 2,
+      "D12": 3
+    }
+  }
+}
