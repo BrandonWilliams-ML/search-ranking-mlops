@@ -9,6 +9,7 @@ mlruns/
 mlflow.db
 artifacts/*
 !artifacts/.gitkeep
+!artifacts/ranker.txt
 models/*
 !models/.gitkeep
 *.log
