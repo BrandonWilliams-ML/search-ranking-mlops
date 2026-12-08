@@ -1,8 +1,3 @@
-import faiss
-from sentence_transformers import SentenceTransformer
-
-
-
 class DenseRetriever:
     """Semantic retrieval using normalized sentence embeddings and FAISS IP."""
 
@@ -37,4 +32,3 @@ class DenseRetriever:
         scores = self.score_all(query)
         order = sorted(range(len(scores)), key=lambda i: scores[i], reverse=True)
         return [(i, scores[i]) for i in order[:top_k]]
-
